@@ -27,7 +27,6 @@ to|TO)
 echo “Only one-way sync”
 ;;
 from|FROM)
-rsync -auvz $OPTS —exclude=‘*log’ —exclude=‘*.RData’ —exclude=‘.sas7bdat’ —exclude=‘*.dta’  —delete 
-$SDSXSRV:$SDSXLOC $ECCOLOC
+rsync -auvz $OPTS —exclude=‘*log’ —exclude=‘*.RData’ —exclude=‘.sas7bdat’ —exclude=‘*.dta’  —delete $SDSXSRV:$SDSXLOC $ECCOLOC
 ;;
 esac
