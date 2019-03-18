@@ -1,7 +1,7 @@
 
 
 #!/bin/bash
-ECCOLOC=./public-private-wagegap-SDS/
+ECCOLOC=./public-private-wagegap-sds/
 SDSXSRV=sdsx.vrdc.cornell.edu
 SDSXLOC=/rdcprojects/br/jrc466-papers/public-private-wagegap/
 OPTS=“—delete-excluded”
@@ -27,6 +27,7 @@ to|TO)
 echo “Only one-way sync”
 ;;
 from|FROM)
-rsync -auvz $OPTS —exclude=‘*log’ —exclude=‘*.RData’ —exclude=‘.sas7bdat’ —exclude=‘*.dta’ —exclude=‘*.csv’ —delete $SDSXSRV:$SDSXLOC $ECCOLOC
+rsync -auvz $OPTS —exclude=‘*log’ —exclude=‘*.RData’ —exclude=‘.sas7bdat’ —exclude=‘*.dta’  —delete 
+$SDSXSRV:$SDSXLOC $ECCOLOC
 ;;
 esac
