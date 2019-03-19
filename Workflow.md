@@ -11,8 +11,8 @@ Only subfolders `sample`, `programs`, `analysis_output` and `graphs` have their 
 # **3. At ECCO**
 Folders kept in ECCO are:
 * Home directory: `/ssgprojects/project0008/jrc466-papers/`
-* ECCO repository: `~/public-private-wage-gap`
-* SDS mirror: `~/public-private-wage-gap-sds`
+* ECCO repository: `~/public-private-wagegap`
+* SDS mirror: `~/public-private-wage-gapsds`
 
 # 4. Git steps 
 1. From SDS home directory and its subfolders changes are committed
